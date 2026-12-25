@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1020"/><stop offset="1" stop-color="#17133a"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65e3f2"/><stop offset="1" stop-color="#8c70ff"/></linearGradient></defs>
+<rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1010" cy="180" r="190" fill="#7968ff" opacity=".10"/>
+<g transform="translate(830 40)">
+<rect x="0" y="0" width="155" height="280" rx="25" fill="#101a30" stroke="url(#a)" stroke-width="10"/>
+<rect x="18" y="27" width="119" height="218" rx="9" fill="#26365a"/>
+<rect x="135" y="70" width="250" height="165" rx="18" fill="#111a30" stroke="#8bdff4" stroke-width="10"/>
+<path d="M185 260h150m-100-25v25m55-25v25" stroke="#8bdff4" stroke-width="9" stroke-linecap="round"/>
+<path d="M48 120h58m-58 30h39m130-10h100m-100 25h75" stroke="#bcefff" stroke-width="10" stroke-linecap="round"/>
+</g>
+<text x="84" y="151" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="66" font-weight="700">ScreenMirror</text>
+<text x="88" y="207" fill="#b9c8e8" font-family="Arial,sans-serif" font-size="28">Android screen → Windows PC</text>
+<rect x="88" y="245" width="160" height="5" rx="2.5" fill="url(#a)"/>
+<text x="88" y="291" fill="#8192b8" font-family="Arial,sans-serif" font-size="20">Project documentation • Version 1.4</text>
+</svg>
