@@ -67,6 +67,7 @@
 
 - [Безопасность и разрешения](docs/SECURITY.md)
 - [Технические заметки 1.4](docs/VERSION-1.4.md)
+- [Добавление файлов в GitHub Release](docs/RELEASE-ASSETS.md)
 - [История изменений](CHANGELOG.md)
 
 ---
