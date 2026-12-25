@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="assets/logo.svg" alt="ScreenMirror logo" width="88"><br>
 <img src="assets/banner.svg" alt="ScreenMirror — Android screen to Windows PC" width="100%">
 
 [![Version](https://img.shields.io/badge/version-1.4-7c6cff?style=flat-square)](https://github.com/egor2342424241/ScreenMirror/tree/main)
@@ -8,7 +9,7 @@
 
 **ScreenMirror** — проект для трансляции экрана Android-устройства на компьютер с Windows.
 
-[Скачать Android APK](ScreenMirror-1.4.apk) · [Скачать Windows-клиент](ScreenMirror-PC-1.4.exe) · [Документация](docs/)
+[Релиз v1.4](https://github.com/egor2342424241/ScreenMirror/releases/tag/v1.4) · [Скачать Android APK](ScreenMirror-1.4.apk) · [Скачать Windows-клиент](ScreenMirror-PC-1.4.exe) · [Документация](docs/)
 
 </div>
 
@@ -32,7 +33,7 @@
 
 ## 🖼️ Скриншоты
 
-Скриншоты реального интерфейса пока не добавлены. Они будут размещены здесь после получения захватов экрана Android-приложения и Windows-клиента — иллюстрации не подменяют реальные снимки интерфейса.
+Скриншоты реального интерфейса пока не добавлены. Требования к кадрам и способу их подготовки собраны в [руководстве по скриншотам](docs/SCREENSHOTS.md). После получения снимков Android-приложения и Windows-клиента они будут размещены здесь — иллюстрации не подменяют реальные снимки интерфейса.
 
 ## 🔍 Предварительный технический анализ
 
