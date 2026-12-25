@@ -60,8 +60,7 @@ jobs:
                 method: 'POST',
                 headers: {
                   ...headers,
-                  'Content-Type': 'application/octet-stream',
-                  'Content-Length': String(data.length)
+                  'Content-Type': 'application/octet-stream'
                 },
                 body: data
               }), `Upload ${name}`);
